@@ -6,11 +6,11 @@
 
 1. 打开[实验室仓库](https://github.com/BCI-Lab-jqsj2019/BCI-lab)，点 **Fork → Create fork**。已有副本时，先在自己的副本点 **Sync fork → Update branch**。
 2. 打开[周报模板](Templates/03-每周周报.md)，点 **Raw** 复制内容。回到个人副本根目录，点 **Add file → Create new file**。
-3. 假设组长是 comonlyh，自己的账号是 student01，在文件名栏输入下面的完整路径。按实际情况替换组长、账号和日期，保留大小写。GitHub 会随文件一起创建目录。
+3. 假设你在李昱辉小组，自己的账号是 student01，在文件名栏输入下面的完整路径。按实际情况替换小组名称、账号和日期，保留大小写。GitHub 会随文件一起创建目录。
 
-   `Groups/comonlyh/student01/03-每周周报/2026-12-13.md`
+   `Groups/李昱辉小组/student01/03-每周周报/2026-12-13.md`
 
-4. 粘贴模板并填写，点 **Preview** 检查，再点 **Commit changes** 保存到副本的 main。首次提交时，在副本的 `Groups/comonlyh/README.md` 末尾加一行 `- [student01](student01/)`，替换两处用户名，保存到同一分支。
+4. 粘贴模板并填写，点 **Preview** 检查，再点 **Commit changes** 保存到副本的 main。首次提交时，在副本的 `Groups/李昱辉小组/README.md` 末尾加一行 `- [student01](student01/)`，替换两处用户名，保存到同一分支。
 5. 在副本首页点 **Contribute → Open pull request**。确认目标为 `BCI-Lab-jqsj2019/BCI-lab` 的 `main`，标题可写「student01 · 12 月 13 日周报」。检查 **Files changed**，填写说明并点 **Create pull request**。草稿完成后点 **Ready for review**。
 6. 如需修改，在原副本同一分支继续保存，已有 PR 会更新。合并后再同步副本。
 
@@ -37,5 +37,5 @@
 ## 管理员维护
 
 - 组长先接受仓库邀请，再打开 [CODEOWNERS](.github/CODEOWNERS) 确认其账号没有权限提示。如果旧 PR 未出现审核请求，在 Reviewers 手动选择已加入的组长。
-- 新增小组时，在 Groups 下建组长目录，在首页加入口，并在 CODEOWNERS 末尾按现有格式增加目录规则。更换组长时同时核对仓库权限。
+- 新增小组时，在 Groups 下按中文小组名称建目录，在首页加入口，并在 CODEOWNERS 末尾按现有格式增加目录规则。更换组长时同时核对仓库权限。
 - main 要求通过 PR 更新。通常需要至少一位对应负责人批准。修改已审核内容后请重新审核，合并前处理完所有讨论。仅组织管理员可在 PR 内使用例外合并，例如唯一审核人本人提交时，请在 PR 说明原因。
